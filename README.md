@@ -12,6 +12,9 @@ bimbel-cbt/
 ```
 
 ---
+## Dokumen Terkait
+
+* [Buku Panduan Penggunaan](https://drive.google.com/file/d/1xB1Jx_KaeYAqC_a0_jZsY4DxSw29Ya_Y/view?usp=sharing)
 
 ## 🎨 Frontend (`bimbel-frontend/`)
 
