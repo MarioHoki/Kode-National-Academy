@@ -2,7 +2,7 @@
 
 Repositori ini berisi aplikasi full-stack untuk sistem Computer-Based Test (CBT) yang digunakan dalam pengelolaan bimbingan belajar. Proyek ini terdiri dari dua bagian utama: frontend berbasis React dan backend berbasis Laravel.
 
-## 📁 Struktur Repositori
+## Struktur Repositori
 
 ```
 bimbel-cbt/
@@ -15,8 +15,10 @@ bimbel-cbt/
 ## Dokumen Terkait
 
 * [Buku Panduan Penggunaan](https://drive.google.com/file/d/1xB1Jx_KaeYAqC_a0_jZsY4DxSw29Ya_Y/view?usp=sharing)
+* [Dokumen Alih Hak Sistem](https://drive.google.com/file/d/1xPr9CnrXgwbp-EgcjsZzr5PbCZOVR3l0/view?usp=sharing)
+* [Dokumen Berita Acara](https://drive.google.com/file/d/107tBiiQUSXuE5rh03dIOixq_zewt2rLV/view?usp=sharing)
 
-## 🎨 Frontend (`bimbel-frontend/`)
+## Frontend (`bimbel-frontend/`)
 
 Aplikasi frontend dibangun menggunakan **React** dengan **Vite** sebagai build tool.
 
@@ -86,7 +88,7 @@ bimbel-frontend/
 
 ---
 
-## 🚀 Backend (`sistem-bimbel/`)
+## Backend (`sistem-bimbel/`)
 
 Aplikasi backend dibangun menggunakan **Laravel** framework untuk menyediakan REST API.
 
@@ -190,7 +192,7 @@ sistem-bimbel/
 
 ---
 
-## 🔑 Fitur Utama Sistem
+## Fitur Utama Sistem
 
 ### 1. **Multi-Role System**
 Sistem mendukung tiga role utama:
@@ -219,7 +221,7 @@ Sistem mendukung tiga role utama:
 
 ---
 
-## 🛠️ Teknologi Stack
+## Teknologi Stack
 
 ### Frontend
 | Teknologi | Versi | Fungsi |
@@ -242,7 +244,7 @@ Sistem mendukung tiga role utama:
 
 ---
 
-## 🚀 Cara Menjalankan Proyek
+## Cara Menjalankan Proyek
 
 ### Prerequisites
 - Node.js (v18 atau lebih baru)
@@ -309,7 +311,7 @@ Frontend akan berjalan di `http://localhost:3000`
 
 ---
 
-## 📝 API Endpoints
+## API Endpoints
 
 Backend menyediakan REST API yang dapat diakses melalui `/api/*`. Dokumentasi lengkap endpoint tersedia di:
 - File routes: [sistem-bimbel/routes/api.php](sistem-bimbel/routes/api.php)
@@ -332,7 +334,7 @@ POST   /api/cbt-sessions        # Create sesi CBT
 
 ---
 
-## 🔐 Autentikasi & Otorisasi
+## Autentikasi & Otorisasi
 
 ### Autentikasi
 - Backend menggunakan **Laravel Sanctum** untuk API token authentication
@@ -347,7 +349,7 @@ POST   /api/cbt-sessions        # Create sesi CBT
 
 ---
 
-## 📦 State Management
+## State Management
 
 Frontend menggunakan **Zustand** untuk state management dengan tiga store utama:
 
@@ -369,7 +371,7 @@ Frontend menggunakan **Zustand** untuk state management dengan tiga store utama:
 
 ---
 
-## 🎨 Styling & UI
+## Styling & UI
 
 - **Tailwind CSS** untuk utility-first styling
 - Konfigurasi: [bimbel-frontend/tailwind.config.js](bimbel-frontend/tailwind.config.js)
@@ -379,7 +381,7 @@ Frontend menggunakan **Zustand** untuk state management dengan tiga store utama:
 
 ---
 
-## 🧪 Testing
+## Testing
 
 ### Backend Testing
 ```bash
@@ -395,7 +397,7 @@ npm run test
 
 ---
 
-## 📂 Database Schema
+## Database Schema
 
 Database utama mencakup tabel-tabel:
 - `users` - Data pengguna (admin, guru, siswa)
@@ -416,29 +418,16 @@ Detail schema dapat dilihat di: [sistem-bimbel/database/migrations/](sistem-bimb
 
 ---
 
-## 🤝 Kontribusi
+## Kontribusi
 
-Proyek ini merupakan tugas kelompok untuk mata kuliah Rekayasa Perangkat Lunak (RPL).
+Proyek ini merupakan tugas kelompok 5 kelas 3SI2 untuk mata kuliah Rekayasa Perangkat Lunak (RPL).
 
 ### Tim Pengembang
-- Frontend Developer
-- Backend Developer
-- Database Administrator
-- UI/UX Designer
-- Project Manager
+- Ahmad Aikun (222312949)
+- Diva Dwi Cahyo (222313059)
+- Mario Hoki Wijaya Wangsa Nata (222313195)
+- Maulidia Destariani (222313201)
+- Navisa Rahmawati (222313292)
+- Zakia Faza Adila (222313443)
 
 ---
-
-## 📄 Lisensi
-
-Proyek ini dibuat untuk keperluan akademik STIS Semester 5.
-
----
-
-## 📞 Kontak & Support
-
-Untuk pertanyaan atau dukungan, silakan hubungi tim pengembang.
-
----
-
-**Last Updated**: December 2025

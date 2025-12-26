@@ -125,12 +125,18 @@ export default function ContentManager() {
   });
 
   const deleteMutation = useMutation({
-    mutationFn: async (id) => api.delete(`${API_ENDPOINTS.ADMIN_CONTENTS}/${id}`),
+    mutationFn: async (id) => api.delete(`admin/landing-contents/${id}`),
     onSuccess: () => {
       queryClient.invalidateQueries(['admin-contents']);
       setIsDeleteOpen(false);
       toast.success('Konten dihapus');
     },
+    onError: (err) => {
+        console.error("Gagal menghapus:", err);
+        const pesan = err.response?.data?.message || 'Gagal menghapus data. Cek Console.';
+        toast.error(pesan);
+        setIsDeleteOpen(false); // Tutup modal agar tidak macet
+    }
   });
 
   // Handlers
@@ -341,6 +347,7 @@ export default function ContentManager() {
         isOpen={isDeleteOpen}
         onClose={() => setIsDeleteOpen(false)}
         onConfirm={() => deleteMutation.mutate(selectedItem.id)}
+        isLoading={deleteMutation.isPending}
         title="Hapus Konten"
         message="Apakah Anda yakin ingin menghapus konten ini? Tindakan ini tidak dapat dibatalkan."
       />

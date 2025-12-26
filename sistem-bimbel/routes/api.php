@@ -16,6 +16,7 @@ use App\Http\Controllers\Api\Admin\StudentController;
 use App\Http\Controllers\Api\Admin\FeedbackController;
 use App\Http\Controllers\Api\Admin\AnnouncementController as AdminAnnouncement;
 use App\Http\Controllers\Api\Admin\UserManagementController;
+use App\Http\Controllers\Api\Admin\LandingContentController;
 use App\Http\Controllers\Api\QuestionMaker\QuestionPackageController;
 use App\Http\Controllers\Api\QuestionMaker\QuestionController;
 use App\Http\Controllers\Api\QuestionMaker\QuestionReportController;
@@ -68,7 +69,8 @@ Route::middleware(['auth:sanctum', 'role:admin_manajemen'])
         Route::apiResource('programs', ProgramController::class);
         Route::apiResource('teachers', TeacherController::class);
         Route::apiResource('announcements', AdminAnnouncement::class);
-        Route::apiResource('landing-contents', \App\Http\Controllers\Api\Admin\LandingContentController::class);
+        Route::apiResource('landing-contents', LandingContentController::class);
+        Route::delete('/landing-contents/{id}', [LandingContentController::class, 'destroy']);
         // Students
         Route::apiResource('students', StudentController::class);
         Route::get('students/{id}/programs', [StudentController::class, 'getPrograms']);
